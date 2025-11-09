@@ -1,0 +1,85 @@
+/* Custom CSS (cleaned) — INFO1005 template */
+
+html { font-size: 1rem; scroll-behavior: smooth; scroll-padding-top: 4rem; }
+body { font-family: 'Montserrat', sans-serif !important; background: #fff; margin: 0 auto; padding: 0; }
+
+/* Landing background image */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif !important;
+  background: url("../img/background.jpg") center/cover no-repeat fixed;
+}
+
+.overlay { display:none; }
+
+/* Landing text */
+.landing-content { position: relative; z-index: 1; color: #1f2937; text-align: center; top: 40vh; }
+
+/* NAVBAR */
+.navbar { background: #ff6a00; }                   /* orangered vibe */
+.nav-link, .navbar-brand { color: #fff; cursor: pointer; }
+.nav-link { margin-right: 1rem !important; border-radius: 100px; }
+.nav-link:hover, .navbar-brand:hover { background: #fff; color: #6b7280; border-radius: 100px; }
+.navbar-collapse { justify-content: flex-end; border: 0; }
+.navbar-toggler { background: #ff9800 !important; border: 0; color: #fff; }
+a.active { background: #ff9800; border-radius: 100px; }
+
+/* TYPE & ELEMENTS */
+h1, h2, h3, h4, h5 { font-family: 'Oswald', sans-serif; }
+h1 { color: #ff6a00; padding-top: 4rem; padding-bottom: 1rem; font-size: 3rem; }
+h2 { color: #ff6a00; padding-top: .5rem; font-size: 2.5rem; }
+h3 { padding: 1rem 0 .3rem; color: #ff9800; }
+h4 { font-size: 1rem; padding-bottom: 1rem; text-transform: uppercase; color: #6b7280; }
+p, ul, ol, li, a { color: #6b7280; }
+
+/* “Intro” paragraph style (if used on landing) */
+p.intro { color: #1f2937; font-size: 1.1em; padding-top: 1em; text-align: left; }
+
+/* MAIN/ASIDE separation (no Bart image in header) */
+header { background: none; }
+.main { border-left: 4px solid #ff9800; padding-left: 3rem; margin: 20px 0; }
+.aside { padding-right: 3rem; margin: 20px 0; }
+
+/* Hero social */
+a.headsocial i { color: #16a34a; }
+a.headsocial:hover i { color: #ef4444; }
+
+/* Emphasis */
+span.standout { color: #06b6d4; font-weight: 700; }
+
+/* Footer social */
+a.footsocial i { color: #7c3aed; }
+a.footsocial:hover i { color: #ef4444; }
+
+/* Progress bars */
+.progress { height: 36px; margin: 16px; }
+.progress .progress-bar { background-color: #ffe0b2; color: #111827; }
+.adobe{ background-color:#22c55e;} .micro{ background-color:#ef4444;} .socmedia{ background-color:#7c3aed;}
+
+/* Cards */
+.card { border: 2px solid #ff6a00 !important; }
+
+/* Brand avatar in navbar (replaces .bart) */
+.brand-avatar { width: 40px; height: 40px; object-fit: cover; border-radius: 100px; }
+
+/* Portfolio lightbox (keep if you use it) */
+.portfolio-img { cursor: pointer; object-fit: cover; height: 200px; width: 100%; }
+.modal-img, .modal-video { width: 100%; max-height: 60vh; object-fit: contain; }
+
+/* Typewriter headline (index) */
+.home { margin-bottom: 0; background: #fff; height: 750px; align-items: center; }
+.intro { font-size: 5rem; color: #ff9800; }
+.typewrite { padding: 0; font-size: 5rem; display: inline-block; color: #ff6a00; }
+.break:after { content: '\A'; white-space: pre; }
+
+/* Responsive tweaks */
+@media (max-width: 575.98px) { p { color: #7c3aed; } .main { border: none; } }
+@media (min-width: 576px) and (max-width: 767.98px) { p { color: #16a34a; } .main { border: none; } }
+@media (min-width: 768px) and (max-width: 991.98px) { p { color: #2563eb; } }
+@media (min-width: 992px) and (max-width: 1199.98px) { p { color: #db2777; } }
+@media (min-width: 1200px) { p { color: #6b7280; } }
+@media (min-width: 1400px) { p { color: #fb079a; } }
